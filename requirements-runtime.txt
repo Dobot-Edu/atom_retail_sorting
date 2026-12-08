@@ -1,0 +1,26 @@
+# Runtime reference for Linux x86_64 / Python 3.8.20.
+# Versions read from the working Atom environment; not a full environment lock.
+# Install Conda pinocchio=3.1.0, casadi=3.6.5 and tk first (see README).
+# Install the appropriate CPU/CUDA torch wheels BEFORE this file.
+# Robot SDK and ultralytics source are bundled under vendor/; do not pip-install them.
+# Keep only one OpenCV distribution; GUI preview requires the non-headless build.
+numpy==1.23.0
+scipy==1.10.1
+torch==2.3.0
+torchvision==0.18.0
+opencv-python==5.0.0.93
+pyrealsense2==2.55.1.6486
+cyclonedds==0.10.5
+ruckig==0.6.5
+spatialmath-python==1.1.14
+meshcat==0.3.2
+matplotlib==3.7.5
+colorama==0.4.6
+Pillow==10.4.0
+PyYAML==6.0.1
+requests==2.32.3
+tqdm==4.66.4
+pandas==2.0.3
+seaborn==0.13.2
+psutil==7.0.0
+ultralytics-thop==2.1.6

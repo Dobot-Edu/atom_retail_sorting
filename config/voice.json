@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "mode": "wav",
+  "host": "192.168.8.234",
+  "port": 51235,
+  "udp_port": 51236,
+  "timeout_seconds": 5.0,
+  "startup_timeout_seconds": 20.0,
+  "playback_timeout_seconds": 15.0,
+  "enable_tts_service": true,
+  "volume": 50,
+  "audio_files": {
+    "initialized": "initialized.wav",
+    "started": "started.wav",
+    "completed": "completed.wav"
+  },
+  "messages": {
+    "initialized": "机器人初始化完成",
+    "started": "开始执行商业分拣任务",
+    "completed": "商业分拣任务完成"
+  }
+}

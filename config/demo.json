@@ -1,0 +1,22 @@
+{
+  "vision_host": "127.0.0.1",
+  "vision_port": 65432,
+  "camera_serial": "035322251145",
+  "image_width": 640,
+  "image_height": 480,
+  "camera_fps": 30,
+  "target_names": [
+    "Aliens"
+  ],
+  "confidence": 0.7,
+  "preview_interval_seconds": 0.2,
+  "vision_timeout_seconds": 60,
+  "home_station": 1004,
+  "pick_station": 1001,
+  "place_station": 1003,
+  "startup_heading_deg": 0.0,
+  "pick_heading_deg": 90.0,
+  "place_heading_deg": 0.0,
+  "return_heading_deg": 0.0,
+  "upright_max_aspect": 0.95
+}

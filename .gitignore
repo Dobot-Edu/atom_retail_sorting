@@ -1,0 +1,16 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 运行日志
+logs/
+*.log
+
+# 虚拟环境
+.venv/
+venv/
+
+# 本地密钥配置
+.env
+.env.*
+!.env.example
